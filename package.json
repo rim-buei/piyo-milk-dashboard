@@ -24,7 +24,7 @@
   "devDependencies": {
     "@nuxt/eslint": "1.17.0",
     "@nuxt/test-utils": "4.4.0",
-    "oxfmt": "0.80.0",
+    "oxfmt": "0.81.0",
     "vitest": "5.1.2"
   }
 }
